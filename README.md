@@ -48,13 +48,6 @@ Full Stack Developer · Applied AI/ML · Offline-First Mobile Systems · GSSoC '
 
 ---
 
-### GitHub Activity
-
-![Sammed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sammed321&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sammed321&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ### Let's Connect
 - **Portfolio:** [sammed-patil-mentalist.vercel.app](https://sammed-patil-mentalist.vercel.app/)
 - **Email:** sammedpatil923@gmail.com
