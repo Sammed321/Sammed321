@@ -45,6 +45,7 @@ Full Stack Developer · Applied AI/ML · Offline-First Mobile Systems · GSSoC '
 | **AI Badminton Coach** | CV biomechanics coaching platform using MediaPipe 33-point BlazePose & Soft-Voting Ensemble (95.67% hold-out accuracy across 5 stroke classes). | React 19, TypeScript, FastAPI, OpenCV, Scikit-Learn |
 | **Smart College Bus Tracker** | Zero-cost dual Flutter monorepo (Student + Driver GPS) for KLS GIT (18 buses, 10 routes, 22 stops) with offline SQLite breadcrumbs & `.pmtiles` map. | Flutter, Dart, Firebase RTDB, SQLite, MapLibre |
 | **[Illuminate Spark](https://github.com/Sammed321/illuminate-spark)** | KLS GIT E-Cell event portal with Framer Motion/GSAP animations, OTP verification & UPI registration flows (deployed on Vercel). | Next.js 16, React 19, GSAP, Framer Motion |
+| **[LearnTrack](https://github.com/Sammed321/learntrack-android)** | Offline-first Android placement prep app with 23-table SQLite DB, adaptive daily scheduler, 3-day delay monitor, Learn Ahead & WhatsApp resource sharing. | React 19, TypeScript, Tailwind CSS, Capacitor 8, SQLite |
 
 ---
 
